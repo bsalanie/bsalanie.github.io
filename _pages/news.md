@@ -7,8 +7,11 @@ author_profile: true
 
 {% include base_path %}
 
+## Marital  Matching and Intrahousehold Allocation
+This is the [first draft](https://bsalanie.github.io/files/MaritalMatchingIntraAlloc30Nov.pdf)  of a chapter for the *Handbook of Intrahousehold Resources*, edited by Pierre--André Chiappori and Costas Meghir.
+
 ##  Treatment Effects with Targeting Instruments
-[My paper with Simon Lee](https://arxiv.org/abs/2007.10432) is now forthcoming at the *Journal of Econometrics*.
+[My paper with Simon Lee](https://www.sciencedirect.com/science/article/abs/pii/S0304407626000746) was published by the *Journal of Econometrics*.
 
 It is a shortened and improved version of *Filtered and Unfiltered Treatment Effects with Targeting Instruments*.
 
