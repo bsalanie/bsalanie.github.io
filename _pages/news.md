@@ -8,14 +8,14 @@ author_profile: true
 {% include base_path %}
 
 ##  Treatment Effects with Targeting Instruments
-[My paper with Simon Lee](https://arxiv.org/abs/2007.10432) is now forthcoming at the *Journal of Econometrics*.
+My paper with Simon Lee was published by  the *Journal of Econometrics*.
 
 It is a shortened and improved version of *Filtered and Unfiltered Treatment Effects with Targeting Instruments*.
 
 Multivalued treatments are commonplace in applications. We explore the use of discrete-valued instruments to control for selection bias in this setting. Our discussion revolves around the concept of targeting: which instruments target which treatments. It allows us to establish conditions under which counterfactual averages and treatment effects are point- or partially-identified for composite complier groups. We explore the additional identifying power of a positive selection assumption. We illustrate its usefulness by revisiting the findings of Kline and Walters (2016) on the Head Start Impact Study. We derive informative bounds that suggest less beneficial effects of Head Start expansions than their parametric estimates.
 
 ## The Econometrics of Matching with Transferable Utility: A Progress Report
-I wrote [this](https://arxiv.org/abs/2604.16127) with Pierre-André Chiappori and Dam Linh Nguyen for a special issue of the *Journal of Mechanism and Institution Design* honoring our late friend [Yinghua He](https://profiles.rice.edu/faculty/yinghua-he).
+I wrote this with Pierre-André Chiappori and Dam Linh Nguyen for a special issue of the *Journal of Mechanism and Institution Design* honoring our late friend [Yinghua He](https://profiles.rice.edu/faculty/yinghua-he).
 
 
 ## Handbook of the Economics of Matching now complete
